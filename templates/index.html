@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="theme-color"
+        content="#7b2cbf">
+
+    <title>
+
+        💜 Advance Happy Birthday Pattuma 💜
+
+    </title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Website Icon -->
+
+    <link rel="icon"
+        href="{{ url_for('static', filename='images/icon.png') }}">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+
+<!-- =======================================================
+     FLOATING DECORATIONS
+======================================================= -->
+
+<div class="hearts"></div>
+
+<div class="floatingStar">✨</div>
+
+<div class="floatingStar">💜</div>
+
+<div class="floatingStar">⭐</div>
+
+<div class="floatingStar">🌸</div>
+
+
+
+<!-- =======================================================
+     PAGE 1 : SECRET GATE
+======================================================= -->
+
+<section
+    id="page1"
+    class="page active">
+
+    <div class="card">
+
+        <h1>
+
+            💜 Welcome Princess 💜
+
+        </h1>
+
+        <p>
+
+            A magical surprise is waiting...
+
+            <br><br>
+
+            Unlock it using the secret code ✨
+
+        </p>
+
+
+        <input
+            type="text"
+            id="nameInput"
+            autocomplete="off"
+            placeholder="🔐 Enter Reverse Name">
+
+
+        <input
+            type="password"
+            id="dobInput"
+            autocomplete="off"
+            placeholder="📅 Enter Reverse DOB">
+
+
+        <button
+            onclick="checkSecret()">
+
+            🔓 Unlock Surprise
+
+        </button>
+
+
+        <p id="message"></p>
+
+
+        <button
+            id="hintButton"
+            onclick="showHint()"
+            style="display:none;">
+
+            🔍 Need a Hint?
+
+        </button>
+
+
+        <div
+            id="hintBox"
+            style="display:none;">
+
+            <h3>
+
+                ✨ Secret Hint ✨
+
+            </h3>
+
+            <p>
+
+                Birthday Format
+
+                <br><br>
+
+                <b>YYYYMMDD</b>
+
+            </p>
+
+            <p>
+
+                Secret ID
+
+                <br><br>
+
+                <b>i_____ _______ ___a</b>
+
+            </p>
+
+            <p>
+
+                💜 Think carefully...
+
+            </p>
+
+        </div>
+
+
+        <!-- AUDIO -->
+
+        <audio id="wrongAudio">
+
+            <source
+                src="{{ url_for('static', filename='audio/wrong.mp3') }}"
+                type="audio/mpeg">
+
+        </audio>
+
+
+        <audio id="birthdayAudio">
+
+            <source
+                src="{{ url_for('static', filename='audio/advance_birthday.mp3') }}"
+                type="audio/mpeg">
+
+        </audio>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+     PAGE 2 : PREMIUM BIRTHDAY REVEAL
+======================================================= -->
+
+<section
+    id="page2"
+    class="page">
+
+    <div class="birthdayCard">
+
+        <!-- ===========================
+             LOADING SCREEN
+        ============================ -->
+
+        <div id="loadingBox">
+
+            <div class="loader"></div>
+
+            <h2>
+
+                ✨ Creating Something Magical... ✨
+
+            </h2>
+
+            <p>
+
+                Collecting smiles...
+
+                <br>
+
+                Adding memories...
+
+                <br>
+
+                Sprinkling happiness... 💜
+
+            </p>
+
+        </div>
+
+
+        <!-- ===========================
+             BIRTHDAY CONTENT
+        ============================ -->
+
+        <div
+            id="birthdayContent"
+            style="display:none;">
+
+            <p class="topTitle">
+
+                ✨ Just For You ✨
+
+            </p>
+
+
+            <h1 class="birthdayHeading">
+
+                🎂 Advance Happy Birthday 🎂
+
+            </h1>
+
+
+            <div class="titleDivider"></div>
+
+
+            <!-- PHOTO -->
+
+            <div class="photoSection">
+
+                <div class="photoGlow">
+
+                    <img
+                        src="{{ url_for('static', filename='images/pattuma.jpg') }}"
+                        alt="Pattuma">
+
+                </div>
+
+            </div>
+
+
+            <!-- NAME -->
+
+            <h1 class="pattumaName">
+
+                💜 Pattuma 💜
+
+            </h1>
+
+
+            <h3 class="realName">
+
+                ~ Alla Mahima Kumari ~
+
+            </h3>
+
+
+            <div class="nameDivider"></div>
+
+
+            <!-- MESSAGE -->
+
+            <div class="messageBox">
+
+                <p>
+
+                    A beautiful soul deserves
+                    a beautiful celebration.
+
+                </p>
+
+                <p>
+
+                    May every dream
+                    find its way to you.
+
+                    <br><br>
+
+                    May every smile
+                    stay with you forever.
+
+                </p>
+
+                <p>
+
+                    Thank you for being
+                    one of the sweetest people
+                    in my life. 💜
+
+                </p>
+
+                <p class="blessing">
+
+                    ✨ Keep Smiling
+
+                    <br>
+
+                    Keep Shining
+
+                    <br>
+
+                    Keep Being You 💜
+
+                </p>
+
+            </div>
+
+
+            <!-- DECORATION -->
+
+            <div class="titleDivider"></div>
+
+            <p style="font-size:18px;color:#ffd6ff;">
+
+                🌸 Every heartbeat is bringing
+                your special day closer... 🌸
+
+            </p>
+
+
+            <!-- BUTTON -->
+
+            <button
+
+                id="continueBtn"
+
+                onclick="startCountdown()">
+
+                🎂 Start the Countdown
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+     PAGE 3 : PREMIUM COUNTDOWN
+======================================================= -->
+
+<section
+    id="page3"
+    class="page">
+
+    <div class="countdownCard">
+
+        <!-- HEADER -->
+
+        <p class="topTitle">
+
+            ✨ Every Second Is Precious ✨
+
+        </p>
+
+        <h1 class="birthdayHeading">
+
+            👑 The Countdown To Your Special Day 👑
+
+        </h1>
+
+        <div class="titleDivider"></div>
+
+
+        <!-- LIVE CLOCK -->
+
+        <h3>
+
+            🕒 Current Time
+
+        </h3>
+
+        <div
+            id="liveClock"
+            class="liveClock">
+
+            00:00:00
+
+        </div>
+
+        <p id="todayDate">
+
+            Loading...
+
+        </p>
+
+        <hr>
+
+
+        <!-- COUNTDOWN -->
+
+        <h2>
+
+            🎂 Birthday Begins In 🎂
+
+        </h2>
+
+        <p class="countdownText">
+
+            Every heartbeat...
+            Every smile...
+            Every second...
+            brings us closer to your special day. 💜
+
+        </p>
+
+
+        <div class="countdownContainer">
+
+            <div class="timeBox">
+
+                <h1 id="days">
+
+                    0
+
+                </h1>
+
+                <span>
+
+                    Days
+
+                </span>
+
+            </div>
+
+
+            <div class="timeBox">
+
+                <h1 id="hours">
+
+                    0
+
+                </h1>
+
+                <span>
+
+                    Hours
+
+                </span>
+
+            </div>
+
+
+            <div class="timeBox">
+
+                <h1 id="minutes">
+
+                    0
+
+                </h1>
+
+                <span>
+
+                    Minutes
+
+                </span>
+
+            </div>
+
+
+            <div class="timeBox">
+
+                <h1 id="seconds">
+
+                    0
+
+                </h1>
+
+                <span>
+
+                    Seconds
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEART -->
+
+        <div class="heartBeat">
+
+            ❤️
+
+        </div>
+
+
+        <!-- QUOTES -->
+
+        <div
+            id="quoteBox"
+            class="quoteBox">
+
+            Every second brings us closer to your beautiful day ❤️
+
+        </div>
+
+
+        <!-- FOOTER MESSAGE -->
+
+        <div class="footerMessage">
+
+            💜
+
+            No matter how many birthdays come,
+
+            may your smile always stay the same.
+
+            <br><br>
+
+            Wishing you happiness,
+            peace,
+            success,
+            and endless beautiful memories.
+
+            💜
+
+        </div>
+
+
+        <!-- ACTION BUTTONS -->
+
+        <div class="actionButtons">
+
+            <button
+                onclick="logoutUser()">
+
+                🔒 Logout
+
+            </button>
+
+            <button
+                class="byeButton"
+                onclick="endJourney()">
+
+                👋 Bye Pattuma
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================================
+     FLOATING DECORATIONS
+======================================================= -->
+
+<div class="hearts"></div>
+
+<div class="floatingStar"
+     style="left:10%; animation-delay:0s;">
+    ✨
+</div>
+
+<div class="floatingStar"
+     style="left:30%; animation-delay:3s;">
+    💜
+</div>
+
+<div class="floatingStar"
+     style="left:55%; animation-delay:6s;">
+    ⭐
+</div>
+
+<div class="floatingStar"
+     style="left:75%; animation-delay:9s;">
+    🌸
+</div>
+
+<div class="floatingStar"
+     style="left:90%; animation-delay:12s;">
+    ✨
+</div>
+
+
+
+<!-- =======================================================
+     BACKGROUND MUSIC
+======================================================= -->
+
+<audio
+    id="happySong"
+    loop>
+
+    <source
+        src="{{ url_for('static', filename='audio/happy_birthday_song.mp3') }}"
+        type="audio/mpeg">
+
+</audio>
+
+
+
+<!-- =======================================================
+     FOOTER
+======================================================= -->
+
+<footer
+    style="position:fixed;
+           bottom:10px;
+           width:100%;
+           text-align:center;
+           color:rgba(255,255,255,.45);
+           font-size:13px;
+           pointer-events:none;">
+
+    Made with ❤️ especially for Pattuma
+
+</footer>
+
+
+
+<!-- =======================================================
+     JAVASCRIPT
+======================================================= -->
+
+<script
+src="{{ url_for('static', filename='js/script.js') }}">
+</script>
+
+
+</body>
+
+</html>
