@@ -47,7 +47,7 @@ function checkSecret(){
     .toLowerCase();
 
 
-    let correctName="allA amihaM iramuK";
+    let correctName="iramuk amiham alla";
 
     let correctDOB="10028012";
 
